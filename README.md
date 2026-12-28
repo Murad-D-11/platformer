@@ -2,6 +2,8 @@
 
 A five-level 2D platformer written in Python and Pygame. I drew the sprites; the music is by Masasuke M and Timmy Ong.
 
+**[Portfolio write-up](https://dashdamirovmurad.com/projects.html#robo_trials)** on my website.
+
 | Main menu | Level 3 |
 |---|---|
 | ![Main menu](docs/robo-menu.png) | ![Level 3](docs/robo-level3.png) |
